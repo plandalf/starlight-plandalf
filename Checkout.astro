@@ -1,0 +1,7 @@
+---
+import { element } from './markup.js'
+declare const __PLANDALF_MODE__: 'live' | 'test'
+interface Props { link:string; mode?:'live'|'test' }
+const [,attrs] = element('Checkout', Astro.props, {mode:__PLANDALF_MODE__}, Astro.url.pathname)
+---
+<div {...attrs}></div>

@@ -1,0 +1,46 @@
+{
+  "name": "starlight-plandalf",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Buy buttons, Checkouts and Deadline timers for Starlight",
+  "repository": "github:plandalf/starlight-plandalf",
+  "keywords": [
+    "astro",
+    "starlight",
+    "starlight-plugin",
+    "plandalf"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./*.astro": "./*.astro",
+    "./markdoc": "./markdoc.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "*.astro",
+    "index.js",
+    "index.d.ts",
+    "markup.js",
+    "client.js",
+    "markdoc.js",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "astro": "^7.5.3",
+    "@astrojs/starlight": "^0.43.4",
+    "@astrojs/markdoc": "^2.1.7"
+  },
+  "peerDependenciesMeta": {
+    "@astrojs/markdoc": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  }
+}

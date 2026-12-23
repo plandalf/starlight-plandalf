@@ -1,0 +1,20 @@
+---
+import { element } from './markup.js'
+declare const __PLANDALF_MODE__: 'live' | 'test'
+interface Props {
+  link: string
+  label?: string
+  frame?: 'modal'|'slideout'|'bottom'|'fullscreen'
+  size?: 'standard'|'compact'|'wide'|'fullscreen'
+  timer?: string
+  align?: 'left'|'centre'|'right'
+  className?: string
+  mode?: 'live'|'test'
+}
+const [,attrs,label,align] = element('BuyButton', {
+  label: Astro.locals.t('plandalf.buy'), ...Astro.props
+}, {mode:__PLANDALF_MODE__}, Astro.url.pathname)
+---
+<div style={`margin:1em 0;text-align:${align}`}>
+  <button {...attrs} style="float:none;margin:0;background:var(--sl-color-text-accent);color:var(--sl-color-black);font:inherit;font-weight:600;padding:.65em 1.2em;border:0;border-radius:4px;cursor:pointer">{label}</button>
+</div>

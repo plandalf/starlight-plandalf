@@ -1,0 +1,7 @@
+---
+import { element } from './markup.js'
+declare const __PLANDALF_MODE__: 'live' | 'test'
+interface Props { slug:string; frame?:'inline'|'bar'|'banner' }
+const [,attrs] = element('DeadlineTimer', Astro.props, {mode:__PLANDALF_MODE__}, Astro.url.pathname)
+---
+<div {...attrs} style={Astro.props.frame === "bar" ? "margin:0;height:0" : undefined}></div>
